@@ -5,6 +5,7 @@ import Nav from "./components/Nav";
 import Mainroute from "./routes/Mainroute";
 
 const App = () => {
+  // State for active todos
   const [todos, settodos] = useState([]);
 
   return (

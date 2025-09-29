@@ -1,4 +1,3 @@
-// src/routes/Mainroute.jsx
 import { Routes, Route } from "react-router-dom";
 import Create from "../components/Create";
 import Read from "../components/Read";
